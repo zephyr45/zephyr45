@@ -1,22 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="240" viewBox="0 0 960 240" role="img" aria-labelledby="title desc">
-  <title id="title">Anurag | Java backend engineering</title>
-  <desc id="desc">Reliability, distributed systems, and open source.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="160" viewBox="0 0 960 160" role="img" aria-labelledby="title desc">
+  <title id="title">Anurag Singh | Java backend engineering</title>
+  <desc id="desc">Java, Spring Boot, and distributed systems.</desc>
   <defs>
     <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101c30"/><stop offset="1" stop-color="#102a32"/></linearGradient>
     <linearGradient id="line"><stop stop-color="#5eead4"/><stop offset="1" stop-color="#93c5fd"/></linearGradient>
   </defs>
-  <rect width="960" height="240" rx="16" fill="url(#bg)"/>
-  <path d="M0 238H960" stroke="url(#line)" stroke-width="4"/>
+  <rect width="960" height="160" rx="12" fill="url(#bg)"/>
+  <path d="M0 158H960" stroke="url(#line)" stroke-width="4"/>
+  <g transform="translate(245,-2) scale(.75)">
   <g fill="none" stroke="#294451" stroke-width="1.5">
     <path d="M727 57L828 35L911 86L863 169L750 187L689 121Z M727 57L863 169 M828 35L750 187 M689 121L911 86"/>
     <circle cx="797" cy="112" r="66" stroke-dasharray="4 8"/>
   </g>
   <g fill="#5eead4"><circle cx="727" cy="57" r="5"/><circle cx="863" cy="169" r="5"/><circle cx="689" cy="121" r="5"/></g>
   <g fill="#93c5fd"><circle cx="828" cy="35" r="5"/><circle cx="911" cy="86" r="5"/><circle cx="750" cy="187" r="5"/></g>
+  </g>
   <g font-family="Segoe UI, Arial, sans-serif">
-    <text x="40" y="49" fill="#5eead4" font-size="13" letter-spacing="3">JAVA BACKEND ENGINEERING</text>
-    <text x="38" y="117" fill="#f1f5f9" font-size="53" font-weight="700">Anurag</text>
-    <text x="40" y="156" fill="#cbd5e1" font-size="20">Building for the failure cases.</text>
-    <text x="40" y="202" fill="#94a3b8" font-size="14">RELIABILITY  /  DISTRIBUTED SYSTEMS  /  OPEN SOURCE</text>
+    <text x="32" y="33" fill="#5eead4" font-size="12" letter-spacing="2">JAVA BACKEND ENGINEERING</text>
+    <text x="30" y="88" fill="#f1f5f9" font-size="42" font-weight="700">Anurag Singh</text>
+    <text x="32" y="126" fill="#cbd5e1" font-size="18">Java · Spring Boot · Distributed systems</text>
   </g>
 </svg>

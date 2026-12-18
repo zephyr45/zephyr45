@@ -60,7 +60,7 @@ def render(merged, opened):
         "",
         f"**{counts[0]} merged PRs** across **{counts[1]} upstream repositories** · **{counts[2]} open PRs**",
         "",
-        "### Currently open",
+        f"<details>\n<summary>Open pull requests ({counts[2]})</summary>",
         "",
     ]
     if opened:
@@ -71,11 +71,11 @@ def render(merged, opened):
             if not url.startswith(f"https://github.com/{repo}/pull/"):
                 raise ValueError("Unexpected pull request URL")
             status = "Draft" if item.get("draft") else "Open"
-            title = safe_text(item["title"])
+            title = safe_text(re.sub(r"^(?:\[[^\]]+\]\s*)+", "", item["title"]))
             text.append(f"| {safe_text(repo)} | [{title} (#{item['number']})]({url}) | {status} |")
     else:
         text.append("No open upstream pull requests right now.")
-    text += ["", "[View all contributions and live status](https://github.com/search?q=author%3Azephyr45+is%3Apr+-user%3Azephyr45&type=pullrequests)"]
+    text += ["", "</details>", "", "[View all contributions and live status](https://github.com/search?q=author%3Azephyr45+is%3Apr+-user%3Azephyr45&type=pullrequests)"]
     return "\n".join(text), svg
 
 
