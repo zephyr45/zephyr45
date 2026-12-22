@@ -37,14 +37,13 @@ These contributions are **merged upstream**. PR links show my changes, tests, an
 <!-- ACTIVITY:START -->
 <img src="assets/activity.svg" alt="Public upstream contribution activity" width="100%" />
 
-**6 merged PRs** across **5 upstream repositories** · **4 open PRs**
+**7 merged PRs** across **6 upstream repositories** · **3 open PRs**
 
 <details>
-<summary>Open pull requests (4)</summary>
+<summary>Open pull requests (3)</summary>
 
 | Project | Pull request | Status |
 | :--- | :--- | :--- |
-| hibernate/hibernate-reactive | [Release the cache lock when deleting a cached entity (#4714)](https://github.com/hibernate/hibernate-reactive/pull/4714) | Open |
 | apache/seatunnel | [Isolate transactional IDs by sink writer (#13060)](https://github.com/apache/seatunnel/pull/13060) | Open |
 | apache/fluss | [Stream JSON Produce value conversion (#4906)](https://github.com/apache/fluss/pull/4906) | Open |
 | apache/fluss | [Prevent Kafka endpoints on coordinator servers (#4890)](https://github.com/apache/fluss/pull/4890) | Open |
